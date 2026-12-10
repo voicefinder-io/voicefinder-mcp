@@ -1,0 +1,10 @@
+{
+  "name": "voicefinder",
+  "version": "1.0.0",
+  "description": "Text to speech with Voicefinder (Voyager 1): 800+ realistic voices in 55+ languages, emotion tags, sound effects and music.",
+  "mcpServers": {
+    "voicefinder": {
+      "httpUrl": "https://api.voicefinder.io/mcp"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "voicefinder",
+  "version": "1.0.0",
+  "description": "Text to speech with Voicefinder (Voyager 1): 800+ realistic voices in 55+ languages, emotion tags, sound effects and music, mixed to MP3 or WAV.",
+  "author": { "name": "Voicefinder", "email": "support@voicefinder.io", "url": "https://voicefinder.io" },
+  "homepage": "https://voicefinder.io/en/mcp",
+  "repository": "https://github.com/voicefinder-io/voicefinder-mcp",
+  "license": "MIT",
+  "keywords": ["text-to-speech", "tts", "voice", "audio", "mcp"]
+}

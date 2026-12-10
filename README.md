@@ -44,6 +44,21 @@ Settings → Apps & Connectors → create a connector with the URL `https://api.
 ### Any other client
 Use the streamable HTTP transport with `https://api.voicefinder.io/mcp` and OAuth 2.1.
 
+## Listings
+
+[![Voicefinder MCP connector](https://glama.ai/mcp/connectors/io.voicefinder/voicefinder/badges/score.svg)](https://glama.ai/mcp/connectors/io.voicefinder/voicefinder)
+
+- [Glama](https://glama.ai/mcp/connectors/io.voicefinder/voicefinder): browse the server's tools, check its quality score and try it online with the [MCP Inspector](https://glama.ai/mcp/inspector).
+- [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.voicefinder): `io.voicefinder/voicefinder`
+
+## Plugin and extension manifests
+
+This repo doubles as a plugin for clients that install from GitHub:
+
+- **Gemini CLI**: `gemini extensions install https://github.com/voicefinder-io/voicefinder-mcp` (`gemini-extension.json`)
+- **Claude Code plugin**: `.claude-plugin/plugin.json` + `.mcp.json`
+- **Cline and other agents**: step-by-step setup in [`llms-install.md`](llms-install.md), including the API-key header for clients without OAuth
+
 ## Tools
 
 | Tool | What it does |

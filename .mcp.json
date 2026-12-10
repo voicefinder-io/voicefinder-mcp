@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "voicefinder": {
+      "type": "http",
+      "url": "https://api.voicefinder.io/mcp"
+    }
+  }
+}
