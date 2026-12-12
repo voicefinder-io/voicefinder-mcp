@@ -16,7 +16,9 @@ https://api.voicefinder.io/mcp
 
 Registry name: `io.voicefinder/voicefinder` ([official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.voicefinder))
 
-## Connect
+## Installation
+
+There is nothing to download: add the server URL to your client and sign in with OAuth. Per client:
 
 ### Claude (claude.ai and desktop)
 Settings → Connectors → Add custom connector → paste `https://api.voicefinder.io/mcp` → sign in to Voicefinder.
@@ -50,6 +52,8 @@ Use the streamable HTTP transport with `https://api.voicefinder.io/mcp` and OAut
 
 - [Glama](https://glama.ai/mcp/connectors/io.voicefinder/voicefinder): browse the server's tools, check its quality score and try it online with the [MCP Inspector](https://glama.ai/mcp/inspector).
 - [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.voicefinder): `io.voicefinder/voicefinder`
+- [ClaudePluginHub](https://www.claudepluginhub.com/plugins/voicefinder-io-voicefinder): Claude Code plugin
+- [Context7](https://context7.com/voicefinder-io/voicefinder-mcp): docs for coding agents
 
 ## Plugin and extension manifests
 
