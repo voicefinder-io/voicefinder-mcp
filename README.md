@@ -48,6 +48,8 @@ Use the streamable HTTP transport with `https://api.voicefinder.io/mcp` and OAut
 
 ## Listings
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-voicefinder-io-voicefinder-mcp-701ba0ef/badge.svg)](https://www.tensorblock.co/mcp/servers/github-voicefinder-io-voicefinder-mcp-701ba0ef)
+
 [![Voicefinder MCP connector](https://glama.ai/mcp/connectors/io.voicefinder/voicefinder/badges/score.svg)](https://glama.ai/mcp/connectors/io.voicefinder/voicefinder)
 
 - [Glama](https://glama.ai/mcp/connectors/io.voicefinder/voicefinder): browse the server's tools, check its quality score and try it online with the [MCP Inspector](https://glama.ai/mcp/inspector).
